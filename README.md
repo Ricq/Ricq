@@ -1,3 +1,5 @@
+[![Certified Thinker](https://meatproxy.me/badge/c/spmq3.svg)](https://meatproxy.me/c/spmq3)
+
 - 👋 Hi, I’m @Ricq
 - 👀 I’m interested in coding in Scala, Java, Python, information security, games, apps and devices, the demoscene and much more.
 - 🌱 I’m currently learning many things at once, e.g. cryptocoins.
