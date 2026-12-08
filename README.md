@@ -2,7 +2,7 @@
 
 - 👋 Hi, I’m @Ricq
 - 👀 I’m interested in coding in Scala, Java, Python, information security, games, apps and devices, the demoscene and much more.
-- 🌱 I’m currently learning many things at once, e.g. cryptocoins.
+- 🌱 I’m currently learning many things at once, e.g. AI-assisted coding.
 - 💞️ I’m not looking to collaborate
 - 📫 How to reach me: only if you know me.
 
